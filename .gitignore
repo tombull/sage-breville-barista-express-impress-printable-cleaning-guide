@@ -1,0 +1,20 @@
+# macOS / Windows / Linux
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+*~
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local exports & temporary files
+*.pdf
+*.png
+*.log
+tmp/
+_site/
